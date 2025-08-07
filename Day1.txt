@@ -1,0 +1,8 @@
+Rabu: FrontEnd
+Kamis: BackEnd
+
+https://rumbling-tote-100.notion.site/DTP-Programmer-25-26-24722cfd33d2806994d9e165ff86e84d?p=24722cfd33d280afaa2ef46eab47acd2&pm=s
+
+https://fastapi.tiangolo.com/
+
+bedanya Div, Atribute Role dan aria-*
